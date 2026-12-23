@@ -19,11 +19,11 @@ export function Navbar() {
         </a>
 
         <nav className="hidden items-center gap-8 text-xs tracking-widest text-[#2D2926]/75 uppercase md:flex">
+          <a href="#showcase" className="transition hover:text-[#C48B49]">
+            實機畫面
+          </a>
           <a href="#features" className="transition hover:text-[#C48B49]">
             核心功能
-          </a>
-          <a href="#platforms" className="transition hover:text-[#C48B49]">
-            支援平台
           </a>
           <a href="#pricing" className="transition hover:text-[#C48B49]">
             訂閱方案
